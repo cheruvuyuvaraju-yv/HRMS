@@ -1,0 +1,6 @@
+Application Opened
+Login Completed
+New Employee Addeed
+back to search page
+search completed
+Logout Completed

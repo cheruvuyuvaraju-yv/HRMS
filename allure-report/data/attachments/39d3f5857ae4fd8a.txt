@@ -1,0 +1,17 @@
+Application Opened
+Login Completed
+New Employee Addeed
+back to search page
+search completed
+clicked the checkbox
+clicked the link
+clicked edit button
+entered nick name
+selected nationality
+selected marriage status
+employee details updated
+back to search page
+search completed
+clicked the checkbox
+emp deleted
+Logout Completed
